@@ -4,6 +4,8 @@ Full-stack dealership management platform with public storefronts, CRM, inventor
 
 `Production Application` · `Full-Stack` · `Multi-Tenant` · `Portfolio Edition` · `End-to-End Development`
 
+[![CI](https://github.com/wialmeida/multi-tenant-dealership-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/wialmeida/multi-tenant-dealership-platform/actions/workflows/ci.yml)
+
 ---
 
 ## Overview
